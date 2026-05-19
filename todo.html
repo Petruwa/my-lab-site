@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задачи - Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Добавим немного специфичных стилей для списка */
+        ul { list-style: none; padding: 0; text-align: left; }
+        li { 
+            background: #f9f9f9; 
+            margin: 5px 0; 
+            padding: 10px; 
+            display: flex; 
+            justify-content: space-between;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        li:hover { background: #eee; }
+        .delete-btn { color: red; font-weight: bold; margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="calc.html">Калькулятор</a>
+        <a href="todo.html">Задачи</a>
+        <a href="quiz.html">Тест</a>
+    </nav>
+
+    <div class="container">
+        <h1>Список дел</h1>
+        <input type="text" id="taskInput" placeholder="Что нужно сделать?">
+        <button onclick="addTask()">Добавить</button>
+        
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

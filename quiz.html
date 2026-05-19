@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Супер-Тест - Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .question-block { text-align: left; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .options-list { list-style: none; padding: 0; }
+        .score-box { font-size: 1.5em; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="calc.html">Калькулятор</a>
+        <a href="todo.html">Задачи</a>
+        <a href="quiz.html">Тест</a>
+    </nav>
+
+    <div class="container" style="width: 500px;">
+        <h1>Тест на IT-эрудицию</h1>
+        <div id="quiz-content"></div> <!-- Сюда JS вставит вопросы -->
+        
+        <button onclick="checkBigQuiz()" id="submit-btn">Завершить тест</button>
+        <div id="quiz-result" class="score-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Запускаем отрисовку теста сразу при загрузке страницы
+        if (typeof renderQuiz === "function") renderQuiz();
+    </script>
+</body>
+</html>

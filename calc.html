@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор - Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="calc.html">Калькулятор</a>
+        <a href="todo.html">Задачи</a>
+        <a href="quiz.html">Тест</a>
+    </nav>
+
+    <div class="container">
+        <h1>Калькулятор выгоды</h1>
+        <p>Узнайте цену со скидкой</p>
+        
+        <input type="number" id="price" placeholder="Введите цену">
+        <input type="number" id="discount" placeholder="Введите % скидки">
+        
+        <button onclick="calculate()">Рассчитать</button> <!--- при нажатии запускается функция в скрипте-->
+
+        <h3 id="result" style="margin-top: 20px; color: #27ae60;"></h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
